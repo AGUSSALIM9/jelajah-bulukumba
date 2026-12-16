@@ -7,6 +7,7 @@ berkunjung di Bulukumba, khususnya Kecamatan Kindang.
 
 - Website: <https://agussalim9.github.io/jelajah-bulukumba/>
 - Repository: <https://github.com/AGUSSALIM9/jelajah-bulukumba>
+- Penjelasan kode: [`penjelasan-kode.md`](./penjelasan-kode.md)
 
 ## Menjalankan secara lokal
 
