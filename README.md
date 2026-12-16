@@ -3,6 +3,11 @@
 Situs promosi wisata statis untuk mengenalkan destinasi, budaya, dan panduan
 berkunjung di Bulukumba, khususnya Kecamatan Kindang.
 
+## Tautan publik
+
+- Website: <https://agussalim9.github.io/jelajah-bulukumba/>
+- Repository: <https://github.com/AGUSSALIM9/jelajah-bulukumba>
+
 ## Menjalankan secara lokal
 
 Buka `index.html` di browser. Untuk menjalankan server lokal, buka terminal di
@@ -14,16 +19,10 @@ python -m http.server 8000
 
 Kemudian kunjungi `http://localhost:8000`.
 
-## Publikasi dengan GitHub Pages
+## Pembaruan website
 
-Workflow pada `.github/workflows/pages.yml` menerbitkan situs setiap kali ada
-push ke branch `main`. Setelah membuat repository GitHub:
-
-1. Pastikan branch utama bernama `main`, lalu push berkas proyek.
-2. Pada repository, buka **Settings → Pages**.
-3. Pilih **GitHub Actions** sebagai sumber publikasi.
-4. Tunggu workflow selesai. Alamat situs akan berbentuk
-   `https://<nama-pengguna-github>.github.io/<nama-repository>/`.
+Workflow pada `.github/workflows/pages.yml` menerbitkan ulang situs secara
+otomatis setiap kali ada perubahan yang di-push ke branch `main`.
 
 Situs ini tidak memerlukan proses build atau backend. Foto Wikimedia Commons
 ditampilkan bersama atribusi dan lisensinya pada halaman; foto destinasi lain
