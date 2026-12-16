@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Jelajahi pantai, budaya, dan pengalaman bahari Bulukumba, Sulawesi Selatan."
+    />
+    <meta name="theme-color" content="#f8f7f2" />
+    <title>Jelajah Bulukumba Kec. Kindang — Agus Salim</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+    <header class="site-header">
+      <a class="brand" href="#beranda" aria-label="Jelajah Bulukumba Kecamatan Kindang, oleh Agus Salim, ke beranda">
+        <img class="brand-photo" src="agus-salim.jpg" alt="" width="40" height="40" />
+        <span class="brand-copy">
+          <span>jelajah<span class="brand-accent">bulukumba</span></span>
+          <span class="brand-detail">Kec. Kindang · Agus Salim</span>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="visually-hidden">Buka navigasi</span>
+        <span aria-hidden="true" class="menu-icon"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="#destinasi">Destinasi</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#panduan">Panduan</a>
+        <a class="nav-cta" href="#destinasi">Mulai jelajah <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="konten">
+      <section class="hero" id="beranda" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="Pemandangan laut biru dan pantai tropis"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span aria-hidden="true">✳</span> Sulawesi Selatan, Indonesia</p>
+          <h1 id="hero-title">Temukan sisi<br />lain <em>Bulukumba.</em></h1>
+          <p class="hero-copy">
+            Dari laut sebening kristal hingga kisah perahu Phinisi. Sebuah perjalanan
+            yang selalu punya cerita.
+          </p>
+          <a class="button button-light" href="#destinasi">Jelajahi destinasi <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="note-line" aria-hidden="true"></span>
+          <span>Di mana daratan bertemu birunya laut</span>
+        </div>
+        <div class="hero-count" aria-hidden="true">05° 33' LS &nbsp; 120° 12' BT</div>
+      </section>
+
+      <section class="intro section-wrap" aria-labelledby="intro-title">
+        <div class="intro-label">
+          <span class="section-number">01</span>
+          <span class="eyebrow">Kenali Bulukumba</span>
+        </div>
+        <div class="intro-body">
+          <h2 id="intro-title">Satu tempat,<br />banyak <em>cerita.</em></h2>
+          <p>
+            Di ujung selatan Sulawesi, Bulukumba menyimpan pesona pantai, tradisi
+            maritim, dan kehidupan lokal yang hangat. Pelan-pelan saja—setiap sudut
+            punya cara sendiri untuk membuatmu jatuh hati.
+          </p>
+          <div class="history-note">
+            <h3>Sejarah nama Bulukumba</h3>
+            <p>
+              Nama Bulukumba berkembang dari identitas wilayah dan masyarakat setempat
+              sebelum digunakan sebagai nama pemerintahan kabupaten. Dalam tradisi lisan,
+              nama ini sering dikaitkan dengan karakter bentang alam di daerah Bulukumba,
+              meskipun penjelasan rinci asal katanya masih beragam dan belum memiliki satu
+              versi tunggal. Secara administratif, Kabupaten Bulukumba dibentuk pada
+              20 April 1960 berdasarkan Undang-Undang Darurat Nomor 29 Tahun 1959.
+            </p>
+          </div>
+        </div>
+        <div class="intro-stats" aria-label="Keistimewaan Bulukumba">
+          <div><span class="stat-icon" aria-hidden="true">◉</span><strong>Garis pantai</strong><span>untuk dijelajahi</span></div>
+          <div><span class="stat-icon" aria-hidden="true">⌁</span><strong>Warisan bahari</strong><span>yang mendunia</span></div>
+          <div><span class="stat-icon" aria-hidden="true">✳</span><strong>Budaya lokal</strong><span>yang tetap hidup</span></div>
+        </div>
+      </section>
+
+      <section class="destinations section-wrap" id="destinasi" aria-labelledby="destinations-title">
+        <div class="section-heading">
+          <div>
+            <div class="intro-label">
+              <span class="section-number">02</span>
+              <span class="eyebrow">Tempat untuk dituju</span>
+            </div>
+            <h2 id="destinations-title">Pilih petualangan<br /><em>berikutnya.</em></h2>
+          </div>
+          <p>Temukan tempat yang cocok dengan suasana hatimu hari ini.</p>
+        </div>
+
+        <div class="destination-tools">
+          <div class="filter-list" role="group" aria-label="Filter kategori destinasi">
+            <button class="filter-chip is-active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+            <button class="filter-chip" type="button" data-filter="pantai" aria-pressed="false">Pantai</button>
+            <button class="filter-chip" type="button" data-filter="budaya" aria-pressed="false">Budaya</button>
+            <button class="filter-chip" type="button" data-filter="alam" aria-pressed="false">Alam</button>
+          </div>
+          <label class="search-box">
+            <span class="visually-hidden">Cari destinasi</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="destination-search" type="search" placeholder="Cari destinasi..." autocomplete="off" />
+          </label>
+        </div>
+
+        <p class="results-status" id="results-status" aria-live="polite"></p>
+        <div class="destination-grid" id="destination-grid">
+          <article class="destination-card destination-card-featured" data-category="pantai" data-search="tanjung bira pantai pasir putih laut snorkeling">
+            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Tanjung+Bira+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Tanjung Bira di Google Maps">
+              <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85" alt="Air laut biru bergradasi dengan ombak kecil di tepi pantai" loading="lazy" />
+              <span class="card-tag">Pantai</span><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="card-info"><div><p class="card-kicker">01 / Pesisir selatan</p><h3>Tanjung Bira</h3></div><p>Pasir putih lembut dan laut jernih jadi alasan untuk tinggal lebih lama.</p></div>
+          </article>
+          <article class="destination-card" data-category="alam" data-search="apparalang tebing pemandangan laut alam">
+            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Tebing+Apparalang+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Tebing Apparalang di Google Maps">
+              <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85" alt="Pemandangan garis pantai tropis dari atas tebing" loading="lazy" />
+              <span class="card-tag">Alam</span><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="card-info"><div><p class="card-kicker">02 / Bentang alam</p><h3>Tebing Apparalang</h3></div><p>Panorama laut lepas dan tebing karang yang memikat.</p></div>
+          </article>
+          <article class="destination-card" data-category="alam" data-search="donggia wisata kecamatan kindang bulukumba alam">
+            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Wisata+Donggia+Kindang+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Cari lokasi Wisata Donggia di Kindang pada Google Maps">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=85" alt="Ilustrasi pemandangan alam dan perbukitan" loading="lazy" />
+              <span class="card-tag">Alam</span><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="card-info"><div><p class="card-kicker">03 / Kecamatan Kindang</p><h3>Wisata Donggia</h3></div><p>Kenali destinasi Donggia di Kindang. Pastikan akses dan informasi kunjungan terkini kepada warga setempat.</p></div>
+          </article>
+          <article class="destination-card" data-category="pantai" data-search="pantai bara pasir putih berenang pesisir">
+            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Pantai+Bara+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Pantai Bara di Google Maps">
+              <img src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1000&q=85" alt="Pantai tenang dengan pasir cerah dan air laut biru" loading="lazy" />
+              <span class="card-tag">Pantai</span><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="card-info"><div><p class="card-kicker">04 / Waktu santai</p><h3>Pantai Bara</h3></div><p>Suasana pesisir yang teduh untuk menikmati hari dengan lebih pelan.</p></div>
+          </article>
+          <article class="destination-card" data-category="budaya" data-search="ammatoa kajang budaya adat hitam suku">
+            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Kawasan+Adat+Ammatoa+Kajang+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat kawasan adat Ammatoa Kajang di Google Maps">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg/1280px-Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg" alt="Papan informasi kawasan adat Tanatoa Kajang di antara rumah adat dan rumpun bambu" loading="lazy" />
+              <span class="card-tag">Budaya</span><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="card-info"><div><p class="card-kicker">05 / Tradisi hidup</p><h3>Ammatoa Kajang</h3></div><p>Mengenal kearifan lokal dan tradisi masyarakat adat Kajang.<small class="image-credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg" target="_blank" rel="noopener noreferrer">Sekar Jarwo Soekarno / Wikimedia Commons</a> · CC BY-SA 4.0</small></p></div>
+          </article>
+          <article class="destination-card" data-category="budaya" data-search="phinisi pinisi pembuat kapal tanaberu budaya bahari">
+            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Pembuatan+Perahu+Phinisi+Tanaberu+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi pembuatan Phinisi di Tanaberu di Google Maps">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bengkel_Pinisi.jpg/1280px-Bengkel_Pinisi.jpg" alt="Kapal Pinisi yang sedang diselesaikan pengrajin di pesisir Tanaberu, Bulukumba" loading="lazy" />
+              <span class="card-tag">Budaya</span><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="card-info"><div><p class="card-kicker">06 / Jejak maritim</p><h3>Kapal Phinisi</h3></div><p>Saksikan tradisi pembuatan kapal kayu warisan para pelaut.<small class="image-credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Bengkel_Pinisi.jpg" target="_blank" rel="noopener noreferrer">Muhammad Imam Adly / Wikimedia Commons</a> · CC BY-SA 4.0</small></p></div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>Belum ada destinasi yang cocok. Coba kata kunci atau kategori lain.</p>
+        <p class="image-note">Foto ilustrasi. Kondisi destinasi dapat berubah; cek informasi lokal sebelum berkunjung.</p>
+      </section>
+
+      <section class="experience" id="pengalaman" aria-labelledby="experience-title">
+        <div class="experience-image" role="img" aria-label="Laut tropis yang luas di bawah cahaya matahari"></div>
+        <div class="experience-content">
+          <div class="intro-label"><span class="section-number">03</span><span class="eyebrow">Lebih dari sekadar pemandangan</span></div>
+          <h2 id="experience-title">Bawa pulang<br /><em>sebuah cerita.</em></h2>
+          <p>Rasakan Bulukumba dengan caramu sendiri. Temui alamnya, kenali budayanya, dan biarkan setiap perjalanan membuka perspektif baru.</p>
+          <a class="text-link" href="#panduan">Rencanakan perjalanan <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="experience-caption"><span aria-hidden="true">✳</span> Pesisir Bulukumba</div>
+      </section>
+
+      <section class="guide section-wrap" id="panduan" aria-labelledby="guide-title">
+        <div class="intro-label"><span class="section-number">04</span><span class="eyebrow">Sebelum berangkat</span></div>
+        <div class="guide-layout">
+          <div class="guide-heading">
+            <h2 id="guide-title">Jelajah dengan<br /><em>lebih bijak.</em></h2>
+            <p>Perjalanan yang baik dimulai dengan persiapan dan rasa hormat.</p>
+          </div>
+          <div class="guide-list">
+            <article><span class="guide-icon" aria-hidden="true">↗</span><div><h3>Rencanakan rute</h3><p>Gunakan peta untuk memeriksa rute, kondisi jalan, dan pilihan transportasi sebelum berangkat.</p></div></article>
+            <article><span class="guide-icon" aria-hidden="true">◌</span><div><h3>Hormati adat setempat</h3><p>Ikuti arahan warga dan pemandu, terutama saat mengunjungi kawasan adat dan tempat sakral.</p></div></article>
+            <article><span class="guide-icon" aria-hidden="true">♻</span><div><h3>Jaga pesisir tetap bersih</h3><p>Bawa kembali sampahmu dan gunakan sumber daya alam dengan penuh tanggung jawab.</p></div></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#beranda" aria-label="Jelajah Bulukumba Kecamatan Kindang, oleh Agus Salim, ke beranda">
+        <img class="brand-photo" src="agus-salim.jpg" alt="" width="40" height="40" />
+        <span class="brand-copy">
+          <span>jelajah<span class="brand-accent">bulukumba</span></span>
+          <span class="brand-detail">Kec. Kindang · Agus Salim</span>
+        </span>
+      </a>
+      <p>Kenali tempatnya. Hargai ceritanya.</p>
+      <a class="back-top" href="#beranda">Kembali ke atas <span aria-hidden="true">↑</span></a>
+      <span class="footer-copy">Panduan wisata independen · Informasi dapat berubah</span>
+    </footer>
+  </body>
+</html>
