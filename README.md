@@ -1,30 +1,78 @@
-# Jelajah Bulukumba — Agus Salim
+# Jelajah Bulukumba - Laravel
 
-Situs promosi wisata statis untuk mengenalkan destinasi, budaya, dan panduan
-berkunjung di Bulukumba, khususnya Kecamatan Kindang.
+Aplikasi promosi wisata Bulukumba berbasis Laravel. Website menampilkan
+destinasi, pencarian, filter kategori, navigasi responsif, sejarah nama
+Bulukumba, serta panduan berkunjung.
 
-## Tautan publik
+## Teknologi
 
-- Website: <https://agussalim9.github.io/jelajah-bulukumba/>
-- Repository: <https://github.com/AGUSSALIM9/jelajah-bulukumba>
-- Penjelasan kode: [`penjelasan-kode.md`](./penjelasan-kode.md)
+- Laravel 13
+- PHP 8.3 atau lebih baru
+- Blade
+- Eloquent ORM
+- PostgreSQL (direkomendasikan) atau SQLite untuk pengembangan
+- JavaScript untuk pencarian/filter dan menu seluler
 
-## Menjalankan secara lokal
+## Persiapan
 
-Buka `index.html` di browser. Untuk menjalankan server lokal, buka terminal di
-folder proyek dan jalankan:
+1. Pastikan PHP, Composer, dan PostgreSQL tersedia.
+2. Salin `.env.example` menjadi `.env`.
+3. Atur koneksi database PostgreSQL di `.env`.
+4. Jalankan perintah berikut:
 
 ```powershell
-python -m http.server 8000
+composer install
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
 ```
 
-Kemudian kunjungi `http://localhost:8000`.
+5. Buka `http://127.0.0.1:8000`.
 
-## Pembaruan website
+Untuk pengujian lokal cepat, gunakan SQLite dengan mengatur
+`DB_CONNECTION=sqlite` dan pastikan `database/database.sqlite` tersedia.
 
-Workflow pada `.github/workflows/pages.yml` menerbitkan ulang situs secara
-otomatis setiap kali ada perubahan yang di-push ke branch `main`.
+## Struktur Laravel
 
-Situs ini tidak memerlukan proses build atau backend. Foto Wikimedia Commons
-ditampilkan bersama atribusi dan lisensinya pada halaman; foto destinasi lain
-bersifat ilustrasi.
+- `routes/web.php` - route halaman utama.
+- `app/Http/Controllers/HomeController.php` - mengambil destinasi dari database.
+- `app/Models/Category.php` - relasi kategori.
+- `app/Models/Destination.php` - relasi destinasi.
+- `resources/views/home.blade.php` - tampilan Blade utama.
+- `public/css/styles.css` - gaya responsif.
+- `public/js/script.js` - pencarian, filter, dan menu.
+- `public/images/agus-salim.jpg` - foto identitas.
+- `database/migrations` - struktur tabel Laravel.
+- `database/seeders` - data awal enam destinasi.
+- `database.sql` - alternatif skema PostgreSQL untuk pgAdmin/psql.
+- `penjelasan-kode.md` - penjelasan lengkap kode Laravel.
+
+## Database
+
+Laravel memakai migration dan seeder:
+
+```powershell
+php artisan migrate:fresh --seed
+```
+
+Tabel utama:
+
+- `categories` - kategori Pantai, Budaya, dan Alam.
+- `destinations` - data destinasi, lokasi peta, foto, kredit, dan status publikasi.
+
+Relasi: satu kategori memiliki banyak destinasi.
+
+## Pengujian
+
+```powershell
+php artisan test
+php artisan view:cache
+php artisan route:list
+```
+
+## Catatan deployment
+
+GitHub Pages hanya menyajikan berkas statis dan tidak menjalankan PHP/Laravel.
+Untuk menayangkan aplikasi Laravel, gunakan hosting PHP yang mendukung
+Laravel, seperti layanan VPS, shared hosting PHP, atau platform cloud dengan
+PHP/Web Server. Jangan gunakan GitHub Pages untuk menjalankan aplikasi ini.

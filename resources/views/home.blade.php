@@ -10,15 +10,15 @@
     <meta name="theme-color" content="#f8f7f2" />
     <title>Jelajah Bulukumba Kec. Kindang — Agus Salim</title>
     <link rel="preconnect" href="https://images.unsplash.com" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="{{ asset('css/styles.css') }}" />
+    <script src="{{ asset('js/script.js') }}" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
 
     <header class="site-header">
       <a class="brand" href="#beranda" aria-label="Jelajah Bulukumba Kecamatan Kindang, oleh Agus Salim, ke beranda">
-        <img class="brand-photo" src="agus-salim.jpg" alt="" width="40" height="40" />
+        <img class="brand-photo" src="{{ asset('images/agus-salim.jpg') }}" alt="" width="40" height="40" />
         <span class="brand-copy">
           <span>jelajah<span class="brand-accent">bulukumba</span></span>
           <span class="brand-detail">Kec. Kindang · Agus Salim</span>
@@ -120,48 +120,51 @@
 
         <p class="results-status" id="results-status" aria-live="polite"></p>
         <div class="destination-grid" id="destination-grid">
-          <article class="destination-card destination-card-featured" data-category="pantai" data-search="tanjung bira pantai pasir putih laut snorkeling">
-            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Tanjung+Bira+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Tanjung Bira di Google Maps">
-              <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85" alt="Air laut biru bergradasi dengan ombak kecil di tepi pantai" loading="lazy" />
-              <span class="card-tag">Pantai</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-info"><div><p class="card-kicker">01 / Pesisir selatan</p><h3>Tanjung Bira</h3></div><p>Pasir putih lembut dan laut jernih jadi alasan untuk tinggal lebih lama.</p></div>
-          </article>
-          <article class="destination-card" data-category="alam" data-search="apparalang tebing pemandangan laut alam">
-            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Tebing+Apparalang+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Tebing Apparalang di Google Maps">
-              <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85" alt="Pemandangan garis pantai tropis dari atas tebing" loading="lazy" />
-              <span class="card-tag">Alam</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-info"><div><p class="card-kicker">02 / Bentang alam</p><h3>Tebing Apparalang</h3></div><p>Panorama laut lepas dan tebing karang yang memikat.</p></div>
-          </article>
-          <article class="destination-card" data-category="alam" data-search="donggia wisata kecamatan kindang bulukumba alam">
-            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Wisata+Donggia+Kindang+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Cari lokasi Wisata Donggia di Kindang pada Google Maps">
-              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=85" alt="Ilustrasi pemandangan alam dan perbukitan" loading="lazy" />
-              <span class="card-tag">Alam</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-info"><div><p class="card-kicker">03 / Kecamatan Kindang</p><h3>Wisata Donggia</h3></div><p>Kenali destinasi Donggia di Kindang. Pastikan akses dan informasi kunjungan terkini kepada warga setempat.</p></div>
-          </article>
-          <article class="destination-card" data-category="pantai" data-search="pantai bara pasir putih berenang pesisir">
-            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Pantai+Bara+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Pantai Bara di Google Maps">
-              <img src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1000&q=85" alt="Pantai tenang dengan pasir cerah dan air laut biru" loading="lazy" />
-              <span class="card-tag">Pantai</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-info"><div><p class="card-kicker">04 / Waktu santai</p><h3>Pantai Bara</h3></div><p>Suasana pesisir yang teduh untuk menikmati hari dengan lebih pelan.</p></div>
-          </article>
-          <article class="destination-card" data-category="budaya" data-search="ammatoa kajang budaya adat hitam suku">
-            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Kawasan+Adat+Ammatoa+Kajang+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat kawasan adat Ammatoa Kajang di Google Maps">
-              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg/1280px-Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg" alt="Papan informasi kawasan adat Tanatoa Kajang di antara rumah adat dan rumpun bambu" loading="lazy" />
-              <span class="card-tag">Budaya</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-info"><div><p class="card-kicker">05 / Tradisi hidup</p><h3>Ammatoa Kajang</h3></div><p>Mengenal kearifan lokal dan tradisi masyarakat adat Kajang.<small class="image-credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg" target="_blank" rel="noopener noreferrer">Sekar Jarwo Soekarno / Wikimedia Commons</a> · CC BY-SA 4.0</small></p></div>
-          </article>
-          <article class="destination-card" data-category="budaya" data-search="phinisi pinisi pembuat kapal tanaberu budaya bahari">
-            <a class="card-image" href="https://www.google.com/maps/search/?api=1&query=Pembuatan+Perahu+Phinisi+Tanaberu+Bulukumba" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi pembuatan Phinisi di Tanaberu di Google Maps">
-              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bengkel_Pinisi.jpg/1280px-Bengkel_Pinisi.jpg" alt="Kapal Pinisi yang sedang diselesaikan pengrajin di pesisir Tanaberu, Bulukumba" loading="lazy" />
-              <span class="card-tag">Budaya</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-info"><div><p class="card-kicker">06 / Jejak maritim</p><h3>Kapal Phinisi</h3></div><p>Saksikan tradisi pembuatan kapal kayu warisan para pelaut.<small class="image-credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Bengkel_Pinisi.jpg" target="_blank" rel="noopener noreferrer">Muhammad Imam Adly / Wikimedia Commons</a> · CC BY-SA 4.0</small></p></div>
-          </article>
+          @foreach ($destinations as $destination)
+            <article
+              class="destination-card @if ($loop->first) destination-card-featured @endif"
+              data-category="{{ $destination->category->slug }}"
+              data-search="{{ $destination->name }} {{ $destination->category->name }} {{ $destination->summary }} {{ $destination->location }}"
+            >
+              <a
+                class="card-image"
+                href="{{ $destination->map_url }}"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Lihat lokasi {{ $destination->name }} di Google Maps"
+              >
+                <img
+                  src="{{ $destination->image_url ?? 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=85' }}"
+                  alt="{{ $destination->image_alt ?? 'Ilustrasi pemandangan alam dan perbukitan' }}"
+                  loading="lazy"
+                />
+                <span class="card-tag">{{ $destination->category->name }}</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="card-info">
+                <div>
+                  <p class="card-kicker">{{ str_pad((string) $destination->display_order, 2, '0', STR_PAD_LEFT) }} / {{ $destination->category->name }}</p>
+                  <h3>{{ $destination->name }}</h3>
+                </div>
+                <p>
+                  {{ $destination->summary }}
+                  @if ($destination->image_credit)
+                    <small class="image-credit">
+                      Foto:
+                      @if ($destination->image_credit_url)
+                        <a href="{{ $destination->image_credit_url }}" target="_blank" rel="noopener noreferrer">{{ $destination->image_credit }}</a>
+                      @else
+                        {{ $destination->image_credit }}
+                      @endif
+                      @if ($destination->image_license)
+                        · {{ $destination->image_license }}
+                      @endif
+                    </small>
+                  @endif
+                </p>
+              </div>
+            </article>
+          @endforeach
         </div>
         <p class="empty-state" id="empty-state" hidden>Belum ada destinasi yang cocok. Coba kata kunci atau kategori lain.</p>
         <p class="image-note">Foto ilustrasi. Kondisi destinasi dapat berubah; cek informasi lokal sebelum berkunjung.</p>
@@ -196,7 +199,7 @@
 
     <footer class="site-footer">
       <a class="brand footer-brand" href="#beranda" aria-label="Jelajah Bulukumba Kecamatan Kindang, oleh Agus Salim, ke beranda">
-        <img class="brand-photo" src="agus-salim.jpg" alt="" width="40" height="40" />
+        <img class="brand-photo" src="{{ asset('images/agus-salim.jpg') }}" alt="" width="40" height="40" />
         <span class="brand-copy">
           <span>jelajah<span class="brand-accent">bulukumba</span></span>
           <span class="brand-detail">Kec. Kindang · Agus Salim</span>

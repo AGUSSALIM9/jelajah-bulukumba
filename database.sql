@@ -28,6 +28,7 @@ CREATE TABLE IF NOT EXISTS destinations (
     image_url TEXT,
     image_alt TEXT,
     image_credit TEXT,
+    image_credit_url TEXT,
     image_license VARCHAR(100),
     image_status VARCHAR(20) NOT NULL DEFAULT 'missing'
         CHECK (image_status IN ('verified', 'illustration', 'missing')),
@@ -81,6 +82,7 @@ INSERT INTO destinations (
     image_url,
     image_alt,
     image_credit,
+    image_credit_url,
     image_license,
     image_status,
     display_order
@@ -95,6 +97,7 @@ SELECT
     d.image_url,
     d.image_alt,
     d.image_credit,
+    d.image_credit_url,
     d.image_license,
     d.image_status,
     d.display_order
@@ -110,6 +113,7 @@ FROM (
             'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=85',
             'Air laut biru bergradasi dengan ombak kecil di tepi pantai',
             'Foto ilustrasi dari Unsplash.',
+            NULL,
             'Unsplash License',
             'illustration',
             1
@@ -124,6 +128,7 @@ FROM (
             'https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85',
             'Pemandangan garis pantai tropis dari atas tebing',
             'Foto ilustrasi dari Unsplash.',
+            NULL,
             'Unsplash License',
             'illustration',
             2
@@ -135,6 +140,7 @@ FROM (
             'Kenali destinasi Donggia di Kindang. Pastikan akses dan informasi kunjungan terkini kepada warga setempat.',
             'Kecamatan Kindang, Kabupaten Bulukumba, Sulawesi Selatan',
             'https://www.google.com/maps/search/?api=1&query=Wisata+Donggia+Kindang+Bulukumba',
+            NULL,
             NULL,
             NULL,
             NULL,
@@ -152,6 +158,7 @@ FROM (
             'https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1000&q=85',
             'Pantai tenang dengan pasir cerah dan air laut biru',
             'Foto ilustrasi dari Unsplash.',
+            NULL,
             'Unsplash License',
             'illustration',
             4
@@ -166,6 +173,7 @@ FROM (
             'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg/1280px-Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg',
             'Papan informasi kawasan adat Tanatoa Kajang di antara rumah adat dan rumpun bambu',
             'Sekar Jarwo Soekarno / Wikimedia Commons',
+            'https://commons.wikimedia.org/wiki/File:Kawasan_Adat_Wisata_Kajang_Ammatoa_03.jpg',
             'CC BY-SA 4.0',
             'verified',
             5
@@ -180,6 +188,7 @@ FROM (
             'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bengkel_Pinisi.jpg/1280px-Bengkel_Pinisi.jpg',
             'Kapal Pinisi yang sedang diselesaikan pengrajin di pesisir Tanaberu, Bulukumba',
             'Muhammad Imam Adly / Wikimedia Commons',
+            'https://commons.wikimedia.org/wiki/File:Bengkel_Pinisi.jpg',
             'CC BY-SA 4.0',
             'verified',
             6
@@ -194,6 +203,7 @@ FROM (
     image_url,
     image_alt,
     image_credit,
+    image_credit_url,
     image_license,
     image_status,
     display_order
@@ -208,6 +218,7 @@ ON CONFLICT (slug) DO UPDATE SET
     image_url = EXCLUDED.image_url,
     image_alt = EXCLUDED.image_alt,
     image_credit = EXCLUDED.image_credit,
+    image_credit_url = EXCLUDED.image_credit_url,
     image_license = EXCLUDED.image_license,
     image_status = EXCLUDED.image_status,
     display_order = EXCLUDED.display_order,
