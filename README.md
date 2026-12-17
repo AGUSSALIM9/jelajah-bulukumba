@@ -70,9 +70,13 @@ php artisan view:cache
 php artisan route:list
 ```
 
-## Catatan deployment
+## Link publik
 
-GitHub Pages hanya menyajikan berkas statis dan tidak menjalankan PHP/Laravel.
-Untuk menayangkan aplikasi Laravel, gunakan hosting PHP yang mendukung
-Laravel, seperti layanan VPS, shared hosting PHP, atau platform cloud dengan
-PHP/Web Server. Jangan gunakan GitHub Pages untuk menjalankan aplikasi ini.
+Website statis hasil render Laravel dapat dibuka langsung:
+
+- <https://agussalim9.github.io/jelajah-bulukumba/>
+
+Workflow `.github/workflows/pages.yml` merender halaman Laravel dengan SQLite
+dan menerbitkan snapshot HTML/CSS/JavaScript ke GitHub Pages. Snapshot ini
+menyediakan tampilan dan interaksi publik, tetapi tidak menjalankan PHP atau
+database langsung di GitHub Pages.
