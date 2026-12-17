@@ -233,11 +233,23 @@ Perintah:
 php artisan test
 ```
 
-## 13. Batasan deployment
+## 13. Deployment publik
 
-GitHub Pages tidak dapat menjalankan PHP/Laravel. Untuk aplikasi Laravel,
-gunakan hosting PHP dengan web server dan akses database. GitHub Pages hanya
-cocok untuk versi statis seperti aplikasi sebelum dikonversi.
+GitHub Pages tidak dapat menjalankan PHP/Laravel secara langsung. Workflow
+`.github/workflows/pages.yml` menyelesaikan masalah tersebut dengan:
+
+1. memasang PHP 8.5;
+2. menginstal dependency Composer;
+3. membuat database SQLite sementara;
+4. menjalankan migration dan seeder;
+5. menjalankan Laravel secara lokal untuk merender halaman;
+6. menyimpan hasil render sebagai `public/index.html`;
+7. mengunggah folder `public` sebagai artifact GitHub Pages.
+
+Karena itu, website publik dapat dibuka langsung tanpa server PHP. Snapshot
+tersebut tetap memiliki tampilan dan interaksi JavaScript, tetapi database
+tidak dijalankan di GitHub Pages. Untuk mengelola data secara dinamis, aplikasi
+Laravel perlu ditempatkan pada hosting PHP dengan database.
 
 ## 14. Ringkasan
 

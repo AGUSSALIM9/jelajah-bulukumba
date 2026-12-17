@@ -7,11 +7,44 @@
       name="description"
       content="Jelajahi pantai, budaya, dan pengalaman bahari Bulukumba, Sulawesi Selatan."
     />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Agus Salim" />
     <meta name="theme-color" content="#f8f7f2" />
+    <link rel="canonical" href="https://agussalim9.github.io/jelajah-bulukumba/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Jelajah Bulukumba Kec. Kindang — Agus Salim" />
+    <meta
+      property="og:description"
+      content="Temukan pantai, budaya, dan pengalaman bahari Bulukumba."
+    />
+    <meta property="og:url" content="https://agussalim9.github.io/jelajah-bulukumba/" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=85"
+    />
+    <meta property="og:image:alt" content="Pemandangan laut biru di Bulukumba" />
+
     <title>Jelajah Bulukumba Kec. Kindang — Agus Salim</title>
     <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="stylesheet" href="{{ asset('css/styles.css') }}" />
     <script src="{{ asset('js/script.js') }}" defer></script>
+    <script type="application/ld+json">
+      @verbatim
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Jelajah Bulukumba",
+        "url": "https://agussalim9.github.io/jelajah-bulukumba/",
+        "inLanguage": "id-ID",
+        "author": {
+          "@type": "Person",
+          "name": "Agus Salim"
+        }
+      }
+      @endverbatim
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>

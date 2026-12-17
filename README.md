@@ -7,7 +7,7 @@ Bulukumba, serta panduan berkunjung.
 ## Teknologi
 
 - Laravel 13
-- PHP 8.3 atau lebih baru
+- PHP 8.4.1 atau lebih baru
 - Blade
 - Eloquent ORM
 - PostgreSQL (direkomendasikan) atau SQLite untuk pengembangan
